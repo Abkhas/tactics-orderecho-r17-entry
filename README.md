@@ -1,8 +1,8 @@
 # ORDER ECHO: every command fires again 2 turns later and conducts through wet ground — cancel it for 9 HP or it burns your own flank — 36 battles, 16 classes, 80 skills, 60 combos, 12 bosses, 36 relics, 24 foes, 18 terrains
 
 [![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261214-1600)
-[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600/Abkhas/tactics-orderecho-r16-entry/rank.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261214-1600)
-[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600/Abkhas/tactics-orderecho-r16-entry/reward.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261214-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600/Abkhas/tactics-orderecho-r17-entry/rank.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261214-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600/Abkhas/tactics-orderecho-r17-entry/reward.svg)](https://make.fun/competitions/best-turn-based-tactics-game-20261214-1600)
 
 One law: **every command you give fires again exactly 2 turns later,
 free, from wherever the unit then stands, aimed the same way.** Plan for
@@ -13,7 +13,8 @@ fire twice).
 
 Every decision is priced on the sheet before you confirm, in large
 type, on one panel beside a board that fills the frame — the board
-itself carries nameplates only, while the panel itemises the combo
+itself carries HP bars only on a calm three-tone board, while the
+panel itemises the combo
 maths, the chain forecast, every foe's telegraphed intent and the
 why-line:
 
@@ -33,19 +34,21 @@ why-line:
   wet or bell ground conducts onward through connected wet/bell
   ground, halving each hop, every hop priced before you confirm:
   T+2 echo 18 → Joss 24→6, wet conduct 9 → Archer 11→2, bell ring
-  5 → Wraith 20→15 and Imp 14→9, the conduct link drawn on the
-  board. Cancelling cuts the whole chain. Under it, one complete
+  5 → Wraith 20→15 and Imp 14→9, forecast in the panel only —
+  the board stays clean. Cancelling cuts the whole chain. Under it, one complete
   why-line (WHY: Tolling 13→7 halved by Forest, no miss roll), every
   foe's exact intent (Repeater→Joss 6, Archer→Mira 7, Hound→Wren 5,
   Wraith→Senn 6, Knight→Ilya 7, Imp→Wren 5) and the boss law-break
   (THE SECOND VOICE: echoes fire TWICE 18+18; Toll→Senn 8 exact).
   7 echoes pending, counted in the footer.
-- **Bright raised-block diorama board** — saturated terrain on a
-  clean readable grid, tile height is the terrain price: high
-  ground stands tall, shallows sink, hush lies flat, bell stone
-  rings; big-eyed creature figures with bellies, arms and boots
-  stand on block tops, boss dominant, nameplates only — no text
-  tags on the grid, thin overlays that never muddy the board.
+- **Calm raised-block diorama board** — terrain in three muted
+  tones (land, cover, wet) so saturation belongs to the units and
+  the one highlighted echo target; tile height is the terrain
+  price: high ground stands tall, shallows sink, hush lies flat.
+  Big-eyed creature figures with bellies, arms and boots stand on
+  block tops, boss dominant, HP bar and intent diamond only — no
+  nameplates, no text on the grid, echo pips at tile edges, one
+  accent ring on the deadly echo, panel in fewer larger lines.
 - **UNDO (U) free** before you confirm an order; nothing is locked
   until Enter.
 - **Blind pressing is negative-EV** — spamming area skills echoes onto

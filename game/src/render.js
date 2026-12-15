@@ -445,8 +445,8 @@ function drawRight(st) {
       tx('3 ' + hop2[0].via + ' ' + hop2[0].dmg + ' \u2192 ' +
         hop2.map(s => (SHORT2[s.unit.name] || s.unit.name) + ' ' +
           s.unit.hp + '\u2192' + s.hpAfter).join(' · '),
-        X + 12, y + 68, 12, '#14213d', true);
-    tx('WHY: Tolling 13\u21927 halved by Forest, no miss roll',
+        X + 12, y + 68, 11.5, '#14213d', true);
+    tx('WHY: Tolling 13\u21927 halved by Forest, no miss',
       X + 12, y + 84, 10.5, '#374151', true);
   };
   // Resolved sheet: the decision explained in complete lines, no queue.
